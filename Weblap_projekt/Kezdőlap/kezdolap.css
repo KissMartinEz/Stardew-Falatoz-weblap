@@ -1,0 +1,78 @@
+.közép{
+    color: black;
+    text-align: center;
+    font-family: "SPIX";
+    font-weight: bolder;
+    margin: 130px auto;
+}
+q{
+    font-size: 30px;
+}
+.kép{
+    padding: 15px;
+    width: 115px;
+    height: auto;
+    box-shadow: 0 4px 8px 0;
+    border-radius: 40px;
+    text-align: center;    
+    margin: 0 auto;
+    transition: ease 1s;
+}
+.kép:hover{
+    width: 150px;
+    height: auto;
+    rotate: 360deg;
+
+}
+#midtab{
+    text-align: center;
+    margin: 10px auto 10px auto;
+    width: 500px;
+}
+
+.text{
+    margin-top: 0px;
+    font-family: "SPIX";
+    color: black;
+    font-weight: bold;
+    text-shadow: 2px 2px 2px rgba(0,0,0,0.3);
+}
+#leírás{
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    text-shadow: 2px 2px 2px rgba(0,0,0,0.3);
+    width: 700px;
+    margin: 150px auto;
+}
+#chefbox{
+    width: 400px;
+    height: 450px;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px 0;
+    text-align: center;
+    margin: 10px auto;
+    font-weight: bolder;
+    font-size: large;
+    transition: 0.3s ease-in-out;
+    img{
+        height: 200px;
+    }
+    h3{
+        margin: 0 auto 20px auto;
+    }
+}
+#chefbox:hover{
+    transform: scale(0.95);
+}
+.rep{
+    margin: 150px auto 0px auto;
+}
+.rep > img{
+    width: 1000px;
+    height: auto;
+    margin: 20px auto 0px auto;
+    text-align: center;
+    box-shadow: 2px 4px 2px rgba(0,0,0,0.5),-2px 0px 2px rgba(0,0,0,0.5);
+}

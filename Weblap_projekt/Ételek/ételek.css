@@ -1,0 +1,36 @@
+li{
+    list-style-type: none;
+    text-transform: uppercase;
+    background-color: rgba(0, 0, 0, 0.2);
+    box-shadow: 0 4px 8px 0;
+    border-radius: 10px;
+    height: 80px;
+    text-align: left;
+    padding: 10px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-weight: bolder;
+    font-size: 20px;
+    text-shadow:2px 2px 2px rgba(0,0,0,0.3);
+    transition: 0.4s;
+}
+li:hover{
+    transform: scale(1.2,1.1);
+}
+.lik{
+    position:absolute;
+    margin-top: 26px;
+    margin-left: 25px;
+}
+li>img{
+    width: 80px;
+    height: auto;
+    text-align: left;
+}
+.jobbli{
+    position:absolute;
+    margin-top: 22px;
+    margin-left: 850px;
+    font-size: 25px;
+    text-transform: none;
+}

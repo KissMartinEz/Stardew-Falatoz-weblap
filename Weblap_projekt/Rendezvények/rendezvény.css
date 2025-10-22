@@ -1,0 +1,72 @@
+.box{
+    box-shadow: 0 4px 8px 0;
+    border-radius: 30px;
+    width: 500px;
+    height: 320px;
+    margin: 0 auto 0 auto;
+    font-size: large;
+    font-weight: bold;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.3);
+    overflow: hidden;
+    display: inline-block;
+    margin-bottom: 30px;
+    transition: 2s;
+}
+#box01:hover{
+    height: 770px;
+}
+#box02:hover{
+    height: 650px;
+}
+img{
+    height: 200px;
+    text-align: center;
+}
+.text{
+    text-align: justify;
+    text-indent: 30px;
+}
+.box1{
+    box-shadow: 0 4px 8px 0;
+    border-radius: 30px;
+    width: 500px;
+    height: 320px;
+    margin: 0 auto 0 auto;
+    font-size: large;
+    font-weight: bold;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.3);
+    overflow: hidden;
+    display: inline-block;
+    margin-bottom: 30px;
+    transition: 2s;
+}
+#box03:hover{
+    height: 600px;
+}
+#box04:hover{
+    height: 670px;
+}
+.box2{
+    box-shadow: 0 4px 8px 0;
+    border-radius: 30px;
+    width: 500px;
+    height: 320px;
+    margin: 0 auto 0 auto;
+    font-size: large;
+    font-weight: bold;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.3);
+    overflow: hidden;
+    display: inline-block;
+    margin-bottom: 30px;
+    transition: 2s;
+}
+#box05:hover{
+    height: 620px;
+}
+#box06:hover{
+    height: 670px;
+}
+

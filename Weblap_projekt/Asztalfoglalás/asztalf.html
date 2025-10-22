@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stardew falatozó</title>
+    <link rel="stylesheet" href="../Main_css/MAIN.css">
+    <link rel="stylesheet" href="asztalf.css">
+    <link rel="icon" type="image/x-icon" href="../Képek/Túlélőburger.png">
+</head>
+<body>
+    <div class="lap">
+        <header class="fejlec">
+            <table class="mid">
+                <tr>
+                    <td><a class="string" href="../Asztalfoglalás/asztalf.html">Asztalfoglalás</a></td>
+                    <td><img id="logo" src="../Képek/logofalat2.0.png" alt="Stardew Falatozó"></td>
+                    <td><span class="string">Creator: <br> Kiss Martin</span></td>
+                </tr>
+            </table>
+                <hr>
+            <table class="mid">
+                <tr>
+                    <td>
+                        <a href="../index.html"><img class="hov" src="../Képek/oldalkezd.png" alt="Kezdőlap"></a>
+                    </td>
+                    <td>
+                        <a href="../Ételek/Ételek.html"><img class="hov" src="../Képek/oldalétel.png" alt="Ételek"></a>
+                    </td>
+                    <td>
+                        <a href="../Rendezvények/rendezvény.html"><img class="hov" src="../Képek/oldalrend.png" alt="Rendezvények"></a>
+                    </td>
+                    <td>
+                        <a href="../Alapanyagok/alapanyag.html"><img class="hov" src="../Képek/oldalalap.png" alt="Alapanyagok"></a>
+                    </td>
+                    <td>
+                        <a href="../Kapcsolat/kapcsolat.html"><img class="hov"  src="../Képek/oldalkapcs.png" alt="Kapcsolat"></a>
+                    </td>
+                </tr>
+            </table>
+            <hr>
+        </header>
+        <main class="mid">
+            <fieldset id="nyitvatartás">
+                <legend><h2>Nyitvatartás</h2></legend>
+                <table class="rakdmárközépre">
+                    <tr>
+                        <td class="bal">Hétfö</td>
+                        <td>10:00 - 20:00</td>
+                    </tr>
+                    <tr>
+                        <td class="bal">Kedd</td>
+                        <td>10:00 - 20:00</td>
+                    </tr>
+                    <tr>
+                        <td class="bal">Szerda</td>
+                        <td>10:00 - 20:00</td>
+                    </tr>
+                    <tr>
+                        <td class="bal">Csütörtök</td>
+                        <td>10:00 - 20:00</td>
+                    </tr>
+                    <tr>
+                        <td class="bal">Péntek</td>
+                        <td>10:00 - 00:00</td>
+                    </tr>
+                    <tr>
+                        <td class="bal">Szombat</td>
+                        <td>10:00 - 00:00</td>
+                    </tr>
+                    <tr>
+                        <td class="bal">Vasárnap</td>
+                        <td>10:00 - 22:00</td>
+                    </tr>
+                </table>
+            </fieldset>
+            <br>
+            <form action="mailto:info@stardewfalatozo.hu">
+                <fieldset>
+                    <legend>Adatok:</legend>
+                    <label>
+                        Név:
+                        <input type="text" required placeholder="Add meg a neved!">
+                    </label>
+                    <br>
+                    <label>
+                        Email:
+                        <input type="email" required placeholder="Add meg az emailed!">
+                    </label>
+                    <br>
+                    <label>
+                        Telefonszám:
+                        <input type="tel" required value="+36">
+                    </label>
+                    <br>
+                </fieldset>
+                <br>
+                <fieldset>
+                    <legend>Foglalási adatok:</legend>
+                    <label>
+                        Idöpont:
+                        <input type="date" required>
+                    </label>
+                    <br>
+                    <label>
+                        Óra:
+                        <input class="rövid" type="time" value="10:00" required>
+                    </label>
+                    <br>
+                    <label>
+                        Fö:
+                        <select class="rövid">
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                            <option>5</option>
+                            <option>6</option>
+                            <option>7</option>
+                            <option>8</option>
+                            <option>9</option>
+                            <option>10 vagy több</option>
+                        </select>
+                    </label>
+                    <br>
+                    <label>
+                        10 vagy több esetén mennyi? <br>
+                        <input class="rövid" type="number" min="10" max="50">
+                    </label>
+                </fieldset>
+                <br>
+                <fieldset>
+                    <legend>Megjegyzés:</legend>
+                    <textarea placeholder="Tegyél egy megjegyzést a foglalással kapcsolatban:"></textarea>
+                </fieldset>
+                <br>
+                <input class="gomb" type="submit" value="Foglalás">
+                <input class="gomb" type="reset" value="Törlés">
+            </form>
+            <br>
+        </main>
+        <footer>
+            <hr>
+            <em>6724 Szeged, Rókusi krt. 27.</em><br>
+            <em>info@stardewfalatozo.hu</em><br>
+            <em>+36 20 000 2024</em><br>
+            <a class="icons" href="https://www.instagram.com"><img src="../Képek/insta-icon.png" alt="instagram"></a>
+            <a class="icons" href="https://www.facebook.com"><img src="../Képek/facebook-icon.png" alt="facebook"></a>
+            <a class="icons" href="https://www.twitter.com"><img src="../Képek/x-icon.png" alt="twitter"></a>
+            <br>
+            <em>© Stardew falatozó - 2024</em>
+            <br>
+            <br>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+@font-face {
+    font-family:'SPIX';
+    src: url(SerifPixel7-llXe.ttf);
+}
+
+body{
+    background-image:url(../Képek/blurbg.jpg);
+    background-attachment: fixed;
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family:'SPIX';
+}
+.lap{
+    width: 1200px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+.fejlec{
+    font-weight: bolder;
+    font-family:'SPIX';
+    width: 1150px;
+    color: #781717;
+    font-weight: bolder;
+    margin: 0 auto 0 auto;
+    display: block;
+    text-align: center;
+    top: 0;
+    position: sticky;
+    background-color: rgba(0,0,0,0.2);
+    border: 2px solid #781717;
+    border-radius: 45px;
+    z-index: 10;
+    backdrop-filter:blur(4px);
+}
+.mid{
+    text-align: center;
+    width: 1100px;
+    margin: 5px auto 5px auto;
+}
+hr{
+    width: 1050px;
+    border:none;
+    height: 2px;
+    background-color: #781717;
+    border-radius: 5px;
+    border-top: 2px solid peru;
+    box-shadow: 2px 2px 2px rgba(0,0,0,0.5);
+}
+#logo{
+    width: 450px;
+    height: auto;
+    margin-right: 45px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+}
+.string{
+    font-size: 22px;
+    text-decoration-line: none;
+    color:rgb(255, 177, 99);
+    text-shadow: 2px 2px 2px black;
+}
+.hov{
+    width: 180px;
+    height: auto;
+    transition: width 1s;
+}
+.hov:hover{
+    width: 220px;
+}
+#active{
+    width: 220px;
+}
+h2{
+    color: #781717;
+    text-align: center;
+    font-family: "SPIX";
+    font-size: 30px;
+    text-shadow: 2px 2px 2px rgba(0,0,0,0.5);
+}
+h3{
+    color: #781717;
+    text-align: center;
+    font-family: "SPIX";
+    text-shadow: 2px 2px 2px rgba(0,0,0,0.5);
+}
+p{
+    letter-spacing: 0.2px;
+}
+footer{
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 45px;
+    width: 1150px;
+    text-align: center;
+    margin: 0 auto 0 auto;
+    text-shadow: 2px 2px 2px rgba(0,0,0,0.5);
+    font-size: 16px;
+    color:rgba(255, 255, 255, 0.87);
+}
+.icons{
+    display: inline-block;
+    transition: 0.3s ease;
+    margin-top: 5px;
+}
+.icons>img{
+    height: 25px;
+}
+.icons:hover{
+    transform: scale(1.1);
+}
+

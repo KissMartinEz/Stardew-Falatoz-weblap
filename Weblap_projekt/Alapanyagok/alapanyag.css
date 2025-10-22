@@ -1,0 +1,26 @@
+p{
+    margin-top: 0;
+}
+.mellé1{
+    display: inline-block;
+    padding: 8px;
+    margin-top: 5px;
+    transition: 0.3s;
+    img{
+        width: 100px;
+    };
+    p{
+        font-size: 18px;
+        font-weight: bolder;
+    }
+}
+.mellé1:hover{
+    transform: scale(1.05);
+}
+summary{
+    font-size: 30px;
+    font-weight: bold;
+    color: #781717;
+    list-style-type: style #781717;
+    text-shadow: 2px 2px 2px black;
+}
